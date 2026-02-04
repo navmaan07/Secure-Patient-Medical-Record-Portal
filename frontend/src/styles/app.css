@@ -1,0 +1,11 @@
+
+body { font-family: Segoe UI, Arial; background:#f4f6f8; margin:0; }
+.container { max-width:1000px; margin:auto; padding:20px; }
+.card { background:#fff; border-radius:8px; padding:16px; margin-bottom:15px;
+        box-shadow:0 2px 8px rgba(0,0,0,0.08); }
+.badge { padding:4px 10px; border-radius:20px; font-size:12px; }
+.badge-encrypted { background:#e8f5e9; color:#2e7d32; }
+.badge-restricted { background:#ffebee; color:#c62828; }
+button { padding:8px 14px; border:none; border-radius:6px; cursor:pointer; }
+.btn-primary { background:#1976d2; color:white; }
+.btn-danger { background:#d32f2f; color:white; }
